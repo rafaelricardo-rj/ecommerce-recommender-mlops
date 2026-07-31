@@ -4,6 +4,8 @@
 >
 > ⚠️ Acesso público mantido apenas até a conclusão da avaliação pelos professores da pós-graduação; depois desse período a exposição à internet será encerrada.
 
+[Video Star](https://youtu.be/zhFcVT0Ukbw)
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.14+-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
